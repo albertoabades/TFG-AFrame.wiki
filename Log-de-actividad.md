@@ -1,0 +1,26 @@
+***
+Tarea del día
+> 01/05/2021:
+* Descarga y vistazo de artículos sobre el estado del arte de la visualización de redes.
+* Consulta al profesor Jesús González Barahona para la generación de líneas desde el .js
+* Búsqueda adicional de artículos sobre el estado del arte en scholar.google.com
+* Duración aproximada: 3 horas
+
+***
+Reuniones
+> 28/04/2021
+* Crear esta Wiki
+* Buscar cómo está el estado del arte para la visualización de redes
+* Agregar en la wiki los documentos encontrados
+* Revisar por parte de Pedro la interfaz del controlador para acceder a los datos desde el .js y explicarlo el próximo día
+* Contar el próximo día qué hacen los diferentes .js
+
+
+***
+Documentación encontrada
+1. WEBS:
+* https://aframe.io/
+* https://jgbarah.github.io/aframe-playground/
+* https://github.com/andreasplesch/aframe-meshline-component
+
+2. DOCS:
