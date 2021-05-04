@@ -9,6 +9,7 @@ Tarea del día
 * Enlaces creados con cilindros desde el .js, (sólo uno). 
 * Revisión de fórmulas de cálculo de ángulos.
 * Revisión de lectura de matrices en js para sacar los valores de todos los del array.
+* Duración aproximada: 1.5 horas
 ***
 Reuniones
 > 28/04/2021
