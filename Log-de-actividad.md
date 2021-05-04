@@ -5,7 +5,10 @@ Tarea del día
 * Consulta al profesor Jesús González Barahona para la generación de líneas desde el .js
 * Búsqueda adicional de artículos sobre el estado del arte en scholar.google.com
 * Duración aproximada: 3 horas
-
+> 04/05/2021:
+* Enlaces creados con cilindros desde el .js, (sólo uno). 
+* Revisión de fórmulas de cálculo de ángulos.
+* Revisión de lectura de matrices en js para sacar los valores de todos los del array.
 ***
 Reuniones
 > 28/04/2021
@@ -14,8 +17,6 @@ Reuniones
 * Agregar en la wiki los documentos encontrados
 * Revisar por parte de Pedro la interfaz del controlador para acceder a los datos desde el .js y explicarlo el próximo día
 * Contar el próximo día qué hacen los diferentes .js
-
-
 ***
 Documentación encontrada
 1. WEBS:
