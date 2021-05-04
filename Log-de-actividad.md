@@ -5,6 +5,8 @@ Tarea del día
 * Consulta al profesor Jesús González Barahona para la generación de líneas desde el .js
 * Búsqueda adicional de artículos sobre el estado del arte en scholar.google.com
 * Duración aproximada: 3 horas
+> 03/05/2021:
+* Búsqueda de artículos para ver el estado del arte
 > 04/05/2021:
 * Enlaces creados con cilindros desde el .js, (sólo uno). 
 * Revisión de fórmulas de cálculo de ángulos.
