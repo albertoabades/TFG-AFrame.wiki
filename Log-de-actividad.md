@@ -13,6 +13,11 @@ Tarea del día
 * Revisión de fórmulas de cálculo de ángulos.
 * Revisión de lectura de matrices en js para sacar los valores de todos los del array.
 * Duración aproximada: 1.5 horas
+> 08/05/2021
+* Matriz para los enlaces creados con cilindros, red de ejemplo completa desde el js.
+* Búsqueda de artículos para ver el estado del arte
+* Subida a Git los papers interesantes encontrados
+* Duración aproximada: 2 horas
 ***
 Reuniones
 > 28/04/2021
