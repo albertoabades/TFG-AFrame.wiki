@@ -18,6 +18,10 @@ Tarea del día
 * Búsqueda de artículos para ver el estado del arte
 * Subida a Git los papers interesantes encontrados
 * Duración aproximada: 2 horas
+> 16/05/2021
+* Cambio en el algoritmo de la generación de cilindros para calcular la distancia entre dos router y crearlo con el tamaño adecuado. Se recuperan las coordenadas de los routers a partir de sus ID y se hace el cálculo de la distancia.
+* Al realizar estos cambios me ha surgido un problema en la recuperación de las coordenadas, se guarda correctamente el objeto pero no recupero correctamente las coordenadas. He escrito un correo al profesor Barahona para ver si me puede echar una mano.
+* Duración aproximada: 2 horas
 ***
 Reuniones
 > 28/04/2021
