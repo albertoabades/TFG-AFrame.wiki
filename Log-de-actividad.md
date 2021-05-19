@@ -22,6 +22,10 @@ Tarea del día
 * Cambio en el algoritmo de la generación de cilindros para calcular la distancia entre dos router y crearlo con el tamaño adecuado. Se recuperan las coordenadas de los routers a partir de sus ID y se hace el cálculo de la distancia.
 * Al realizar estos cambios me ha surgido un problema en la recuperación de las coordenadas, se guarda correctamente el objeto pero no recupero correctamente las coordenadas. He escrito un correo al profesor Barahona para ver si me puede echar una mano.
 * Duración aproximada: 2 horas
+> 19/05/2021
+* Pruebas de la solución de Jesús al problema de las coordenadas (no ha funcionado).
+* Búsqueda de la solución y pruebas para el problema de las coordenadas.
+* Duración aproximada: 2 horas
 ***
 Reuniones
 > 28/04/2021
