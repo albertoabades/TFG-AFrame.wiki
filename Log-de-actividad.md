@@ -40,6 +40,15 @@ Tarea del día
 * Subir los archivos a la carpeta de Github.
 * Crear el README.md con los pasos para cargar en el navegador los diferentes HTML.
 * Duración aproximada: 4 horas
+> 24/05/2021
+* Revisar el TFG de Alejandro para intentar encontrar la solución al problema de recuperar las coordenadas.
+* Duración aproximada: 1.5 horas
+> 25/05/2021
+* Analizar el TFG de Alejandro para entender la forma en la que utiliza A-Frame y el DOM para ver si necesito cambiar mi forma de usarlo.
+* Duración aproximada: 2 horas
+> 26/05/2021
+* Analizar el TFG de Alejandro para entender la forma en la que utiliza A-Frame y el DOM para ver si necesito cambiar mi forma de usarlo.
+* Duración aproximada: 2 horas
 ***
 Reuniones
 > 28/04/2021
