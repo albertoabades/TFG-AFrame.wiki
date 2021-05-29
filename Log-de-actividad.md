@@ -49,6 +49,9 @@ Tarea del día
 > 26/05/2021
 * Analizar el TFG de Alejandro para entender la forma en la que utiliza A-Frame y el DOM para ver si necesito cambiar mi forma de usarlo.
 * Duración aproximada: 2 horas
+> 29/05/2021
+* Pruebas de adaptación del código del TFG de Alejandro para crear una única caja y recuperar sus coordenadas. No funciona.
+* Duración aproximada: 3 horas.
 ***
 Reuniones
 > 28/04/2021
