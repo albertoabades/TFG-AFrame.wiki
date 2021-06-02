@@ -52,6 +52,14 @@ Tarea del día
 > 29/05/2021
 * Pruebas de adaptación del código del TFG de Alejandro para crear una única caja y recuperar sus coordenadas. No funciona.
 * Duración aproximada: 3 horas.
+> 31/05/2021
+* Tras varias pruebas de adaptación del código de Alejandro he llegado a dos escenarios distintos en el que en cada uno funciona una cosa diferente:
+1. Creo un cubo, se pinta correctamente en el browser y trato de recuperar sus coordenadas y su escala, me devuelve algo que parecen valores por defecto y no las que yo le he asignado.
+2. Creo un cubo, en el inspector aparece como una entidad más pero no aparece pintado en el browser, trato de recuperar, y lo consigo, las coordenadas y la escala que yo le he asignado en la creación.
+* Reunión con Pedro para punto de control del estado de avance con el problema de las coordenadas.
+* Subida Github de los archivos necesarios para ejecutar los dos escenarios a los que he llegado.
+* Exposición en un correo para el profesor Jesús del problema al que me enfrento y los escenarios a los que he llegado y así ver si puede ayudarme a encontrar una solución.
+* Duración aproximada: 4 horas.
 ***
 Reuniones
 > 28/04/2021
@@ -64,6 +72,9 @@ Reuniones
 * Revisar el problema con la recuperación de las posiciones de los routers.
 * Posible solución: revisar las inherited properties de los objetos en javascript
 * Limitar la funcionalidad debido al tiempo reducido para terminarlo, una vez terminada la funcionalidad básica tratar de incluir pequeñas mejoras hasta el momento de la entrega.
+> 31/05/2021
+* Ver el punto en el que estaba con el problema de recuperar las coordenadas de un objeto ya creado.
+* Quedar en mandar un correo al profesor Jesús para que me ayude con los dos escenarios a los que había llegado.
 ***
 Documentación encontrada
 1. WEBS:
