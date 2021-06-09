@@ -60,6 +60,12 @@ Tarea del día
 * Subida Github de los archivos necesarios para ejecutar los dos escenarios a los que he llegado.
 * Exposición en un correo para el profesor Jesús del problema al que me enfrento y los escenarios a los que he llegado y así ver si puede ayudarme a encontrar una solución.
 * Duración aproximada: 4 horas.
+> 03/06/2021
+* Seguir probando cambios sobre los dos escenarios que he creado para ver si consigo solucionar los problemas.
+* Duración aproximada: 2 horas.
+> 08/06/2021
+* Seguir probando cambios sobre los dos escenarios que he creado para ver si consigo solucionar los problemas.
+* Duración aproximada: 2 horas.
 ***
 Reuniones
 > 28/04/2021
