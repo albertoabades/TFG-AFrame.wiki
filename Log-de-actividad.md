@@ -66,6 +66,13 @@ Tarea del día
 > 08/06/2021
 * Seguir probando cambios sobre los dos escenarios que he creado para ver si consigo solucionar los problemas.
 * Duración aproximada: 2 horas.
+> 09/06/2021
+* Reunión con Jesús.
+* Búsqueda de información sobre lectura y formato de archivos JSON.
+* Duración aproximada: 2 horas.
+> 10/06/2021
+* Leer un fichero JSON y pintarlo por consola, de momento es un fichero JSON genérico que no tiene relación con el objetivo del TFG.
+* Duración aproximada: 1.5 horas.
 ***
 Reuniones
 > 28/04/2021
@@ -81,6 +88,10 @@ Reuniones
 > 31/05/2021
 * Ver el punto en el que estaba con el problema de recuperar las coordenadas de un objeto ya creado.
 * Quedar en mandar un correo al profesor Jesús para que me ayude con los dos escenarios a los que había llegado.
+> 09/06/2021 (Jesús)
+* Hablar sobre el formato aproximado de la memoria y cómo abordarla, ver plantilla en LATEX para escribir la memoria.
+* Consejo sobre crear un objeto que sea un array de arrays y a partir de ahí obtener los datos para pintar la escena.
+* Recomendaciones para hacer una lectura de un fichero JSON.
 ***
 Documentación encontrada
 1. WEBS:
