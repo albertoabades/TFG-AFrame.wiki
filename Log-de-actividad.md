@@ -73,6 +73,25 @@ Tarea del día
 > 10/06/2021
 * Leer un fichero JSON y pintarlo por consola, de momento es un fichero JSON genérico que no tiene relación con el objetivo del TFG.
 * Duración aproximada: 1.5 horas.
+> 11/06/2021
+* Reunión con Pedro.
+* Poner en marcha la máquina virtual con la OVA que ha preparado Pedro.
+* Revisar los errores que me ha dado tras arrancar la máquina virtual.
+* Duración aproximada: 3.5 horas
+> 12/06/2021
+* Solucionar los errores que me he encontrado al arrancar la máquina virtual.
+* Arrancar mininet en la máquina virtual y probar diferentes escenarios.
+* Me he encontrado diferentes problemas para recuperar los JSON de la máquina virtual y bajarlos a mi ordenador para trabajar offline.
+* Solucionar los diferentes problemas que me he encontrado.
+* Diseñar el esqueleto de la memoria y enviárselo a Pedro para que dé el OK
+* Duración aproximada: 5 horas
+> 13/06/2021
+* Descargar dos tipos de JSON (switches y links) para trabajar offline.
+* Leer los JSON desde el .js y analizar la estructura para poder trabajar con ella.
+* Seleccionar como JSON definitivo el de links, ya que tiene toda la información disponible.
+* Diseñar sobre papel diferentes algoritmos para leer y discriminar la información del JSON. Faltaría desarrollarlo.
+* Revisar la plantilla de Gregorio para la memoria e ir rellenando algunos campos sencillos.
+* Duración aproximada: 6 horas
 ***
 Reuniones
 > 28/04/2021
@@ -92,6 +111,9 @@ Reuniones
 * Hablar sobre el formato aproximado de la memoria y cómo abordarla, ver plantilla en LATEX para escribir la memoria.
 * Consejo sobre crear un objeto que sea un array de arrays y a partir de ahí obtener los datos para pintar la escena.
 * Recomendaciones para hacer una lectura de un fichero JSON.
+> 11/06/2021
+* Explicación de cómo funciona mininet y pasos para arrancarlo en la máquina virtual y cómo se pueden recuperar los distintos JSON para obtener información de los escenarios.
+* Hablar sobre la memoria, poner la tarea de diseñar el esqueleto de la memoria y enviárselo a Pedro antes del lunes.
 ***
 Documentación encontrada
 1. WEBS:
