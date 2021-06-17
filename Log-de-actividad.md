@@ -92,6 +92,17 @@ Tarea del día
 * Diseñar sobre papel diferentes algoritmos para leer y discriminar la información del JSON. Faltaría desarrollarlo.
 * Revisar la plantilla de Gregorio para la memoria e ir rellenando algunos campos sencillos.
 * Duración aproximada: 6 horas
+> 16/06/2021
+* Desarrollar la lógica para generar coordenadas
+* Desarrollar la lógica para crear un objeto del que recuperar las coordenadas para pintar los cubos y los enlaces
+* Probar con con el escenario de links con el JSON recuperado del escenario tree_depth=3
+* Duración aproximada: 2 horas
+> 17/06/2021
+* Descargar de la máquina virtual los JSON del resto de escenarios.
+* Probar todos los escenarios (a lo mejor hay que cambiar la lógica de generación de coordenadas).
+* Generar un html para cada JSON y subirlo a Github.
+* Revisar para descargar los scripts en lugar de tenerlos como URL. (Posible solución)
+* Duración aproximada: 3 horas
 ***
 Reuniones
 > 28/04/2021
