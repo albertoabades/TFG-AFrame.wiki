@@ -103,6 +103,12 @@ Tarea del día
 * Generar un html para cada JSON y subirlo a Github.
 * Revisar para descargar los scripts en lugar de tenerlos como URL. (Posible solución)
 * Duración aproximada: 3 horas
+> 18/06/2021
+* Descargar los scripts de aframe.min.js y aframe-extras.min.js para mantenerlos en local y no depender de la URL
+* Adaptar los html para que lea los scripts de manera local
+* Cambiar la jerarquía de archivos
+* Buscar información sobre las tecnologías usadas para completar la memoria.
+* Duración aproximada: 2.5 horas
 ***
 Reuniones
 > 28/04/2021
